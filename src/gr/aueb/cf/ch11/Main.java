@@ -8,7 +8,7 @@ public class Main {
         Student student = new Student(3, "john", "Lock"); // overloaded constructor
 
         Teacher teacher = new Teacher();
-        Teacher teacher2 = new Teacher(1,"Anna", "Smith");
+        Teacher teacher2 = new Teacher(1, "Anna", "Smith");
 
         teacher2.setLastname("smithou");
 

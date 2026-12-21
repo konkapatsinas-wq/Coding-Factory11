@@ -5,6 +5,16 @@ public class Teacher {
     private String firstname;
     private String lastname;
 
+    public Teacher() {
+
+    }
+
+    public Teacher(long id, String firstname, String lastname) {
+        this.id = id;
+        this.firstname = firstname;
+        this.lastname = lastname;
+    }
+
     public long getId() {
         return id;
     }
