@@ -1,4 +1,4 @@
-package gr.aueb.cf.ch13;
+package gr.aueb.cf.ch13.util;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
@@ -11,7 +11,7 @@ public class PaymentsUtil {
 
 
     /**
-     * Rounds a BigDecimal value to the specified of decimal places HALF_UP rounding mode
+     * Rounds a BigDecimal value to the specified number of decimal places HALF_UP rounding mode
      * @param value  the Big Decimal value to be rounded
      * @param decimalPlaces   the number of decimal places to round to.
      * @return            the rounded BigDecimal value if value is not null, BigDecimal.ZERO otherwise
