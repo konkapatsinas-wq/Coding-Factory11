@@ -1,0 +1,22 @@
+package gr.aueb.cf.ch13;
+
+public class OnlyOneCodingFactoryLazy {
+
+    public static OnlyOneCodingFactoryLazy instance;
+
+    private OnlyOneCodingFactoryLazy() {
+
+    }
+
+    public static OnlyOneCodingFactoryLazy getInstance() {
+        if (instance == null) {
+            instance = new OnlyOneCodingFactoryLazy();
+        }
+        return instance;
+
+        }
+
+    public void sayHello() {
+        System.out.println("Hello Coding");
+    }
+}
