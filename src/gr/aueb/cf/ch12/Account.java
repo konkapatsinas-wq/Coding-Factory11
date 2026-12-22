@@ -12,12 +12,14 @@ public class Account {
 
     }
 
-    public Account(long id, String iban, String firstname, String lastname, String taxNumber, String balance) {
+    public Account(long id, String iban, String firstname, String lastname,
+                   String taxNumber, double balance) {
         this.id = id;
         this.iban = iban;
         this.firstname = firstname;
         this.lastname = lastname;
         this.taxNumber = taxNumber;
+        this.balance = balance;
     }
 
     public long getId() {
@@ -59,6 +61,14 @@ public class Account {
 
     public void setIban(String iban) {
         this.iban = iban;
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+
+    public void setBalance(double balance) {
+        this.balance = balance;
     }
 
     // Public API - Content
